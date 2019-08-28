@@ -8,3 +8,5 @@
 
 * YouTube vedios - [Vedio 1](https://youtu.be/rUO92VfJLs8)
                    [Vedio 2](https://youtu.be/Zqf1_O49ZXg)
+
+* Net informations - [Sources 1](https://www.instructables.com/id/Making-a-Wall-Hanging-Brass-Mechanical-Alarm-Clock/)
