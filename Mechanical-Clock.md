@@ -4,3 +4,4 @@ Some predecessors to the modern clock may be considered as "clocks" that are bas
 [vedio 1](https://www.bing.com/videos/search?q=mechanical+clock+making+video+diy&&view=detail&mid=79E72F04ED37CCF2429079E72F04ED37CCF24290&&FORM=VRDGAR)
 ## https://youtu.be/3MUL65-vZHY
 ### https://youtu.be/JAuRonHZiR8
+These mechanical clocks were intended for two main purposes: for signalling and notification (e.g. the timing of services and public events), and for modeling the solar system. The former purpose is administrative, the latter arises naturally given the scholarly interests in astronomy, science, astrology, and how these subjects integrated with the religious philosophy of the time. The astrolabe was used both by astronomers and astrologers, and it was natural to apply a clockwork drive to the rotating plate to produce a working model of the solar system. 
