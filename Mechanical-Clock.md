@@ -1,3 +1,7 @@
+### Mechanical clock 
+An old watch manufacturer wants to install a unique clock in the lounge area of th
+
+
 A mechanical clock was an instrument for indicating time that had a dial numbered one through twelve, and moving hands. Although such devices were considered ancient by the time of the First... Mechanical clock.
 A clock is an instrument used to measure, keep, and indicate time. The clock is one of the oldest human inventions, meeting the need to measure intervals of time shorter than the natural units: the day, the lunar month, and the year. Devices operating on several physical processes have been used over the millennia.
 ![Image 2](https://github.com/D-Division-2019-2020-Odd/Repo-02/blob/master/Mechanical%20Clocks%20and%20watches%20final%20powerpoint.png) 
