@@ -82,9 +82,8 @@ This video exhibits the construction of a simple and an easy Mechanical Clock. T
 
 * Net informations - [Sources 1](https://www.instructables.com/id/Making-a-Wall-Hanging-Brass-Mechanical-Alarm-Clock/)
 
-* Official site -  info@woodentimes.com
-
-                    David Atkinson
-                    Brunnenweg 6b
-                    36160 Dipperz
-                    Germany
+* Official site -  info@woodentimes.com                                                                               
+                       David Atkinson                                                                                             
+                       Brunnenweg 6b                                                                
+                       36160 Dipperz                                                                                 
+                        Germany
