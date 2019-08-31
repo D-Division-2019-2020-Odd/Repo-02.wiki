@@ -6,7 +6,8 @@
 
 ### 'Team 002'
 
-### Designers - 1. Dhanashri U S 
+### Designers -
+###             1. Dhanashri U S 
 ###             2. Srihari Kashyap
 ###             3. Swati 
 ###             4. Nikhil .
