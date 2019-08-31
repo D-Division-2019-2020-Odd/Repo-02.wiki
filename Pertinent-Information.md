@@ -20,6 +20,9 @@ The mechanical clock, which derived from water clock, was born in medieval Europ
 
 The first tower clocks were actuated by cogwheels pulled by a weight, whose force was regulated by a device called an escapement. However, beginning in the sixteenth century, clock-makers were able to replace the weight with springs and spindles or "conoids" that ensured the same regular movement. This innovation made it possible to produce ever smaller clocks. The clock thus found a place in the halls of palaces, on walls, on mantelpieces, and even in people's pockets.
 
+![MECHLOCK](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOQl4vLwpnkHuo6sNEEdNumgHAVytUBd77yeFV0JlD11DGisL8)
+
+
 
 
 
