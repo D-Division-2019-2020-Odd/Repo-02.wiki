@@ -6,7 +6,10 @@
 
 ### 'Team 002'
 
-### Designers - Dhanashri U S , Srihari Kashyap , Swati ,  Nikhil .
+### Designers - 1. Dhanashri U S 
+                2. Srihari Kashyap 
+                3. Swati 
+                4. Nikhil .
 
 ### Clients - Sanjeev sir .
 
