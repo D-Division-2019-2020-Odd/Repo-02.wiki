@@ -1,7 +1,6 @@
 ### Need statement - A old watch manufacturer wants to install a unique clock in the lounge area of manufacturing unit . Company being known for its history and quality they prefer to showcase a functioning mechanical clock . You are supposed to build a reliable mechanical clock for the company using recent technology .
 
-![It's all a kind of mechanic instrument]
-(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaBf9ftxxLkMT67kCk9TV6k4m3Z8BKEjsf9hL2Q9mhIbz015BV4Q)
+![It's all a kind of mechanic instrument](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaBf9ftxxLkMT67kCk9TV6k4m3Z8BKEjsf9hL2Q9mhIbz015BV4Q)
 
  
 ### Internet sources -
