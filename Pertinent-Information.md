@@ -6,6 +6,8 @@
 ### Internet sources -
 
 * YouTube videos -  [Video 1](https://youtu.be/Zqf1_O49ZXg)
+                    This video exhibits the constuction of a simple and an easy Mechanical Clock. This clock is efficiently made using cardboard boxes and materials.The various materials used for its manufacture are :- (i)Cardboard gear, (ii) Cardboard frame, (iii) Cardboard rocking system, (iv) 100cm of thread, (v) Counter weight(bag with steel nuts), (vi)Wooden pendulum(approx. 40cms), (vii) spokes and straws . 
+                    
                    
 * YouTube videos -  [Video 2](https://youtu.be/rUO92VfJLs8)
 
