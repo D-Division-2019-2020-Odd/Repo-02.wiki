@@ -5,7 +5,8 @@
  
 ### Internet sources -
 
-* YouTube vedios - [Vedio 1](https://youtu.be/rUO92VfJLs8)
+* YouTube vedios - [Video 1](https://youtu.be/rUO92VfJLs8)
+
                    [Vedio 2](https://youtu.be/Zqf1_O49ZXg)
 
 * Net informations - [Sources 1](https://www.instructables.com/id/Making-a-Wall-Hanging-Brass-Mechanical-Alarm-Clock/)
@@ -33,7 +34,7 @@ The first tower clocks were actuated by cogwheels pulled by a weight, whose forc
 
 ## 'HISTORY OF MECHANICAL CLOCKS...' 
 
-In the early to mid-14th century, large mechanical clocks began to appear in the towers of several Italian cities. There is no record of any working models preceding these public clocks that were weight-driven and regulated by verge-and-foliot escapements. Verge-and-foliot mechanisms reigned for more than 300 years with variations in the shape of the foliot, but all had the same basic problem: The period of oscillation depended heavily on the amount of driving forceand the amount of friction in the drive so the rate was difficult to regulate.
+In the early to mid-14th century, large mechanical clocks began to appear in the towers of several Italian cities. There is no record of any working models preceding these public clocks that were weight-driven and regulated by verge-and-foliot escapements. Verge-and-foliot mechanisms reigned for more than 300 years with variations in the shape of the foliot, but all had the same basic problem: The period of oscillation depended heavily on the amount of driving force and the amount of friction in the drive so the rate was difficult to regulate.
 
 
 ![Image of Mechanical Clock](https://cdn.shopify.com/s/files/1/2666/8212/products/Pendulum_Clock_2.jpg?v=1562427135)
