@@ -21,6 +21,9 @@ The first tower clocks were actuated by cogwheels pulled by a weight, whose forc
 
 
 
+
+
+
 ## 'HISTORY OF MECHANICAL CLOCKS...' 
 
                In the early to mid-14th century, large mechanical clocks began to appear in the towers of several 
