@@ -15,6 +15,8 @@
                In the early to mid-14th century, large mechanical clocks began to appear in the towers of several 
 Italian cities. There is no record of any working models preceding these public clocks that were weight-driven and regulated by verge-and-foliot escapements. Verge-and-foliot mechanisms reigned for more than 300 years with variations in the shape of the foliot, but all had the same basic problem: The period of oscillation depended heavily on the amount of driving forceand the amount of friction in the drive so the rate was difficult to regulate.
 
-![Image f Mechanical Clock .:1](https://www.google.com/url?sa=i&source=images&cd=&ved=2ahUKEwj3_5GyxK3kAhWe8XMBHeiXD54QjRx6BAgBEAQ&url=http%3A%2F%2Fwww.gajgallery.com%2FMECHANICAL-CLOCK-SHOWPIECE&psig=AOvVaw1GI6aNvIV4LwyBk4NMZC-A&ust=1567355280804612)
+
+![Image of Mechanical Clock](https://cdn.shopify.com/s/files/1/2666/8212/products/Pendulum_Clock_2.jpg?v=1562427135)
+
 
 
