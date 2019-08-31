@@ -9,9 +9,14 @@
 * YouTube videos -  [Video 1](https://youtu.be/Zqf1_O49ZXg) -
 
 
-       This video exhibits the construction of a simple and an easy Mechanical Clock. This clock is efficiently made using cardboard boxes and materials.The various materials used for its manufacture are :- (i)Cardboard gear, (ii) Cardboard frame, (iii) Cardboard rocking system, (iv) 100 cms of thread, (v) Counter weight(bag with steel nuts), (vi)Wooden pendulum (approx. 40 cms), (vii) spokes and straws . 
-The making is concentrated mostly using the cardboard materials. The body parts of this clock are mounted , glued and sandwiched with the help of card boards . It consists of a gear with 5 notches which act as a key part of the clock . It is mounted on he axle. The thread of 100 cms is tied to the drum and is later attached to the 5 pointed gear . A spring is affixed to it so that the weight will not be too much for the gear to carry as they act as bearings. The whole working done till now is affixed in a cardboard structure. Now the whole gear rotates if we pull down the thread slightly. Some heavy nuts and bolts or metallic accessories are collected which make the structure heavy when tied at the final point of the thread . But as noticed in the video , the gear starts to move with optimum speed due to accelerated gravitational pull fro the surface. Just to antonym the process, a trapezium shaped structure is built which makes the gear rotate from 1 notch to another notch exactly at a duration of 1 second. Things like ice-cream sticks or wooden blocks are utilized to make the pendulum.      
-      This video gives us the information of how a simple clock can be made and altered in later times for the appropriate usage.
+
+
+         This video exhibits the construction of a simple and an easy Mechanical Clock. This clock is efficiently made using cardboard boxes and materials.The various materials used for its manufacture are :- (i)Cardboard gear, (ii) Cardboard frame, (iii) Cardboard rocking system, (iv) 100 cms of thread, (v) Counter weight(bag with steel nuts), (vi)Wooden pendulum (approx. 40 cms), (vii) spokes and straws . 
+         The making is concentrated mostly using the cardboard materials. The body parts of this clock are mounted , glued and sandwiched with the help of card boards . It consists of a gear with 5 notches which act as a key part of the clock . It is mounted on he axle. The thread of 100 cms is tied to the drum and is later attached to the 5 pointed gear . A spring is affixed to it so that the weight will not be too much for the gear to carry as they act as bearings. The whole working done till now is affixed in a cardboard structure. Now the whole gear rotates if we pull down the thread slightly. Some heavy nuts and bolts or metallic accessories are collected which make the structure heavy when tied at the final point of the thread . But as noticed in the video , the gear starts to move with optimum speed due to accelerated gravitational pull fro the surface. Just to antonym the process, a trapezium shaped structure is built which makes the gear rotate from 1 notch to another notch exactly at a duration of 1 second. Things like ice-cream sticks or wooden blocks are utilized to make the pendulum.      
+          This video gives us the information of how a simple clock can be made and altered in later times for the appropriate usage.
+
+
+
          
                     
                    
