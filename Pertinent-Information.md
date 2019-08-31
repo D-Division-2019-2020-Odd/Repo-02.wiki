@@ -18,7 +18,7 @@ The mechanical clock, which derived from water clock, was born in medieval Europ
 The first tower clocks were actuated by cogwheels pulled by a weight, whose force was regulated by a device called an escapement. However, beginning in the sixteenth century, clock-makers were able to replace the weight with springs and spindles or "conoids" that ensured the same regular movement. This innovation made it possible to produce ever smaller clocks. The clock thus found a place in the halls of palaces, on walls, on mantelpieces, and even in people's pockets.
 
 
-## History of Mechanical Clocks 
+## 'HISTORY OF MECHANICAL CLOCKS...' 
 
                In the early to mid-14th century, large mechanical clocks began to appear in the towers of several 
 Italian cities. There is no record of any working models preceding these public clocks that were weight-driven and regulated by verge-and-foliot escapements. Verge-and-foliot mechanisms reigned for more than 300 years with variations in the shape of the foliot, but all had the same basic problem: The period of oscillation depended heavily on the amount of driving forceand the amount of friction in the drive so the rate was difficult to regulate.
