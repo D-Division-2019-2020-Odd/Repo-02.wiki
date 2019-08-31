@@ -5,7 +5,7 @@
  
 ### Internet sources -
 
-* YouTube videos - [Video 1](https://youtu.be/rUO92VfJLs8) [Video 2](https://youtu.be/Zqf1_O49ZXg)
+* YouTube videos - [Video 2](https://youtu.be/rUO92VfJLs8) [Video 1](https://youtu.be/Zqf1_O49ZXg)
 
 * Net informations - [Sources 1](https://www.instructables.com/id/Making-a-Wall-Hanging-Brass-Mechanical-Alarm-Clock/)
 
