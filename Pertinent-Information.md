@@ -80,15 +80,30 @@ This video exhibits the construction of a simple and an easy Mechanical Clock. T
                    
 * YouTube videos -  [Video 2](https://youtu.be/rUO92VfJLs8)         
 
+                                      
 
 
 
-                                    
-                     
+
+
+
+
+
+
+
+
+
                      Introduction to Antique Mechanical clocks:-                                                      
                                   This video takes us through the journey of fascinating world of clocks and ideology . It explains us the basic functions of simple time only mehanical clock, its movements and ultimately how a clock tells time .
 It also exihibits the movements of parts of clcock reassemble and then put it in peak so that it will run reliably . This will give us a solid foundation for future training , inspection, commom magnet tutorials, procedures ans lubrication in detail.                                   
            For this tutorial, it is tied up with the time only movement available from time savers {(part no.: 30468 in the times savers catelogue) or on its website}The tools we need are (i)(ii)(iii)(iv)(v)
+
+
+
+
+
+
+
 
 HOW A CLOCK WORKS:-
 
@@ -96,7 +111,16 @@ HOW A CLOCK WORKS:-
 
 
 
-                        The power source makes the spring weight which provides the power to move the gear on its wheels on the train . There is is a lot of power stored here.So it must have some way to control this relay. This control is provided y the escapement . This acts like a switch to slowly meter the release the power 1 to 3 times through the escape wheel . The rate at which this escape wheel turns is controlled by the pendulum, the timing source . The length of the pendulum determines the rate at which it swings to and fro i.e., longer the length of pendulum , slower will be the rate at which it swings whereas shorter the length of pendulum, faster will be the rate at which the pendulum swings.                   
+
+
+
+
+
+
+
+
+
+   The power source makes the spring weight which provides the power to move the gear on its wheels on the train . There is is a lot of power stored here.So it must have some way to control this relay. This control is provided y the escapement . This acts like a switch to slowly meter the release the power 1 to 3 times through the escape wheel . The rate at which this escape wheel turns is controlled by the pendulum, the timing source . The length of the pendulum determines the rate at which it swings to and fro i.e., longer the length of pendulum , slower will be the rate at which it swings whereas shorter the length of pendulum, faster will be the rate at which the pendulum swings.                   
        The pendulum is connected to the escapement through the crunch which allows the escapement and pendulum to work together. The escapement also provides the power to the crunch to keep the pendulum swinging. The escape wheel controls how fast all the wheels in thewheel train turn.
 The wheel ratios in the wheel train are selected so that 1 hour in the clock turns excatly once per hour to display the time in minutes. Thats where we put the big hand on the clock to indicate the minutes. In order to dispaly both minutes and hours , the motion work's divides the hour limitation of minute hand by 12. To move the hour hand around the dial for every 12 rotations of the minute hand.          
       
