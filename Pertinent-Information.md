@@ -164,8 +164,11 @@ The complete train has 5 major building blocks
 (iii) The timing source                                                                                                            
 (iv) The wheel source                                                                                               
 (v)The motion works
+   
 
 
+
+             Initially it is exhibiting the front part of the clock movement. The square winding of the armour is facing forward as is the center  armour with the hands of the clock attached. Associated with the center armour is a special set of wheels and pinions called "THE MOTION WORKS". They give this curving around the center armour to the right make up "THE WHEEL TRAIN". The clock movement is held together by 2 flat pieces of brass called Plates. A clock movement must have atleast 2 plates , a front plate and a back plate .These plates are held together by spokes and pillars . These pillars are remitted to the plates . Often the pillars are driven into 1 plate with threaded nuts or table pins holding the other plate in place . so that atleast 1 plate can be removed to service the movement.
 
 
       
