@@ -197,3 +197,31 @@ Then comes the involute tooth profile. It exhibits the sloping sides and a squar
                        Brunnenweg 6b                                                                
                        36160 Dipperz                                                                                 
                         Germany
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+### PARTS OF A MECHANICAL CLOCK;
+
+
+
+
+
+
+
+
+
+
+https://www.clockworks.com/pics/pics-clock-parts/cp9.jpg
