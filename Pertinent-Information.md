@@ -253,6 +253,9 @@ Split washers are similar to C clips as they attach various parts to the movemen
 
 ![Bracket clock handle](https://www.clockworks.com/pics/pics-clock-parts/thumbs/cp43.jpg)
 
+Bracket Clock Handle
+3 1/2 inch wide, 1 1/2 inch tall, solid brass Bracket Clock top handle. A Bracket clock is a square clock with a square dial, this is the handle that mounts to the top of the clock case.
+
 ![Mix bushings](https://www.clockworks.com/pics/pics-clock-parts/thumbs/cp20.jpg)
 
 ![Arbor bushings](https://www.clockworks.com/pics/pics-clock-parts/thumbs/cp26.jpg)
