@@ -108,7 +108,15 @@ This video exhibits the construction of a simple and an easy Mechanical Clock. T
 
 
 
-  This video takes us through the journey of fascinating world of clocks and ideology . It explains us the basic functions of simple time only mehanical clock, its movements and ultimately how a clock tells time .
+
+
+
+
+
+
+
+
+This video takes us through the journey of fascinating world of clocks and ideology . It explains us the basic functions of simple time only mehanical clock, its movements and ultimately how a clock tells time .
 It also exihibits the movements of parts of clcock reassemble and then put it in peak so that it will run reliably . This will give us a solid foundation for future training , inspection, commom magnet tutorials, procedures ans lubrication in detail.                                   
            For this tutorial, it is tied up with the time only movement available from time savers {(part no.: 30468 in the times savers catelogue) or on its website}The tools we need are (i)(ii)(iii)(iv)(v)
 
@@ -134,7 +142,12 @@ HOW A CLOCK WORKS:-
 
 
 
-   The power source makes the spring weight which provides the power to move the gear on its wheels on the train . There is is a lot of power stored here.So it must have some way to control this relay. This control is provided y the escapement . This acts like a switch to slowly meter the release the power 1 to 3 times through the escape wheel . The rate at which this escape wheel turns is controlled by the pendulum, the timing source . The length of the pendulum determines the rate at which it swings to and fro i.e., longer the length of pendulum , slower will be the rate at which it swings whereas shorter the length of pendulum, faster will be the rate at which the pendulum swings.                   
+
+
+
+
+
+ The power source makes the spring weight which provides the power to move the gear on its wheels on the train . There is is a lot of power stored here.So it must have some way to control this relay. This control is provided y the escapement . This acts like a switch to slowly meter the release the power 1 to 3 times through the escape wheel . The rate at which this escape wheel turns is controlled by the pendulum, the timing source . The length of the pendulum determines the rate at which it swings to and fro i.e., longer the length of pendulum , slower will be the rate at which it swings whereas shorter the length of pendulum, faster will be the rate at which the pendulum swings.                   
        The pendulum is connected to the escapement through the crunch which allows the escapement and pendulum to work together. The escapement also provides the power to the crunch to keep the pendulum swinging. The escape wheel controls how fast all the wheels in thewheel train turn.
 The wheel ratios in the wheel train are selected so that 1 hour in the clock turns excatly once per hour to display the time in minutes. Thats where we put the big hand on the clock to indicate the minutes. In order to dispaly both minutes and hours , the motion work's divides the hour limitation of minute hand by 12. To move the hour hand around the dial for every 12 rotations of the minute hand.          
 
@@ -155,8 +168,41 @@ THE GOING TRAIN:-
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
                     In a clock , the larger gears are called  wheels . The wheels engage smaller gears called pinons. A group of gears and pinons that interact with each other to accomplish aspecific function is called a "TRAIN". The going train is the time train of our clock. Its called a going train because, this part of a clock must operate or go continusoly if the clock is to keep time.
 Clocks may have more than 1 train .Many clocks have a straight train and some have both the straight train and a chained train as well as a going train. NO matter how many trains aclock may have, they are all dependent on the going train. The movement is a time only movement . So it has only 1 train.
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 The complete train has 5 major building blocks                                                                             
 (i) The power source                                                                      
@@ -165,6 +211,17 @@ The complete train has 5 major building blocks
 (iv) The wheel source                                                                                               
 (v)The motion works
    
+
+
+
+
+
+
+
+
+
+
+
 
 
 
