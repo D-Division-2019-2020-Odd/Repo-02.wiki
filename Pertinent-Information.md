@@ -143,7 +143,7 @@ The wheel ratios in the wheel train are selected so that 1 hour in the clock tur
 
 
 
-[https://youtu.be/OWtvbCOkIMM](video 3)
+* You Tube videos - [https://youtu.be/OWtvbCOkIMM](video 3)
       
 * Net informations - [Sources 1](https://www.instructables.com/id/Making-a-Wall-Hanging-Brass-Mechanical-Alarm-Clock/)
 
