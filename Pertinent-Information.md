@@ -246,6 +246,11 @@ Then comes the involute tooth profile. It exhibits the sloping sides and a squar
 
 ![E-Style washers](https://www.clockworks.com/pics/pics-clock-parts/cp17.jpg)
 
+
+
+
+Split washers are similar to C clips as they attach various parts to the movement. These are usually used more on cuckoo clocks. There is 100 mixed sizes in this pack
+
 ![Bracket clock handle](https://www.clockworks.com/pics/pics-clock-parts/thumbs/cp43.jpg)
 
 ![Mix bushings](https://www.clockworks.com/pics/pics-clock-parts/thumbs/cp20.jpg)
