@@ -221,3 +221,46 @@ Then comes the involute tooth profile. It exhibits the sloping sides and a squar
 
 
 ![German hand nuts](https://www.clockworks.com/pics/pics-clock-parts/cp9.jpg)
+
+![American hand nuts](https://www.clockworks.com/pics/pics-clock-parts/cp14.jpg)
+
+![Pendulum nuts](https://www.clockworks.com/pics/pics-clock-parts/cp8.jpg)
+
+![Clock nuts](https://www.clockworks.com/pics/pics-clock-parts/thumbs/cp18.jpg)
+
+![Click spring assortment](https://www.clockworks.com/pics/pics-clock-parts/thumbs/cp36.jpg)
+
+![Kieninger click spring](https://www.clockworks.com/pics/pics-clock-parts/thumbs/cp34.jpg)
+
+![Clicks and Rivets](https://www.clockworks.com/pics/pics-clock-parts/thumbs/cp5.jpg)
+
+![Clicks, wires and rivets](https://www.clockworks.com/pics/pics-clock-parts/thumbs/cp27.jpg)
+
+![Tapered pins](https://www.clockworks.com/pics/pics-clock-parts/thumbs/cp2.jpg)
+
+![Clock hand washers](https://www.clockworks.com/pics/pics-clock-parts/thumbs/cp7.jpg)
+
+![Wooden screw assortment](https://www.clockworks.com/pics/pics-clock-parts/thumbs/cp39.jpg)
+
+![Rivets assort](https://www.clockworks.com/pics/pics-clock-parts/thumbs/cp33.jpg)
+
+![E-Style washers](https://www.clockworks.com/pics/pics-clock-parts/cp17.jpg)
+
+![Bracket clock handle](https://www.clockworks.com/pics/pics-clock-parts/thumbs/cp43.jpg)
+
+![Mix bushings](https://www.clockworks.com/pics/pics-clock-parts/thumbs/cp20.jpg)
+
+![Arbor bushings](https://www.clockworks.com/pics/pics-clock-parts/thumbs/cp26.jpg)
+
+![Machine screws](https://www.clockworks.com/pics/pics-clock-parts/thumbs/cp21.jpg)
+
+![Clock hair springs](https://www.clockworks.com/pics/pics-clock-parts/thumbs/cp22.jpg)
+
+![Verge assortment](https://www.clockworks.com/pics/pics-clock-parts/thumbs/cp23.jpg)
+
+![Movement brackets](https://www.clockworks.com/pics/pics-clock-parts/thumbs/cp29.jpg)
+
+![Chimeboard mounts](https://www.clockworks.com/pics/pics-clock-parts/thumbs/cp30.jpg)
+
+![Seat board mounts](https://www.clockworks.com/pics/pics-clock-parts/thumbs/cp28.jpg)
+
