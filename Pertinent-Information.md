@@ -78,10 +78,8 @@ This video exhibits the construction of a simple and an easy Mechanical Clock. T
          
                     
                    
-* YouTube videos -  [Video 2](https://youtu.be/rUO92VfJLs8)         
-
-                                      
-
+* YouTube videos -  [Video 2](https://youtu.be/rUO92VfJLs8)  
+   
 
 
 
@@ -93,7 +91,18 @@ This video exhibits the construction of a simple and an easy Mechanical Clock. T
 
 
 
-                     Introduction to Antique Mechanical clocks:-                                                      
+ Introduction to Antique Mechanical clocks:-  
+
+
+
+
+
+
+
+
+
+
+                                                    
                                   This video takes us through the journey of fascinating world of clocks and ideology . It explains us the basic functions of simple time only mehanical clock, its movements and ultimately how a clock tells time .
 It also exihibits the movements of parts of clcock reassemble and then put it in peak so that it will run reliably . This will give us a solid foundation for future training , inspection, commom magnet tutorials, procedures ans lubrication in detail.                                   
            For this tutorial, it is tied up with the time only movement available from time savers {(part no.: 30468 in the times savers catelogue) or on its website}The tools we need are (i)(ii)(iii)(iv)(v)
