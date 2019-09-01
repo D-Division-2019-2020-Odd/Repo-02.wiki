@@ -228,6 +228,10 @@ The complete train has 5 major building blocks
              Initially it is exhibiting the front part of the clock movement. The square winding of the armour is facing forward as is the center  armour with the hands of the clock attached. Associated with the center armour is a special set of wheels and pinions called "THE MOTION WORKS". They give this curving around the center armour to the right make up "THE WHEEL TRAIN". The clock movement is held together by 2 flat pieces of brass called Plates. A clock movement must have atleast 2 plates , a front plate and a back plate .These plates are held together by spokes and pillars . These pillars are remitted to the plates . Often the pillars are driven into 1 plate with threaded nuts or table pins holding the other plate in place . so that atleast 1 plate can be removed to service the movement.
 
 
+
+                    Between the plates are the gears and other parts that make movement . It consists of an Arbor. Arbors support things like pinions and wheels . There is a short section with a smaller diameter which slips into the bushing hole and together they make up a low friction bearing that allows the arbor to rotate freely between the plates . It also has a wheel . It is usually made up of brass .Generally wheels have 20 or more teeth . And there is a cut pinion ususlly made up of steel . These teeth are called leaves in clock's speak. Cut pinions have usually less thn 20 leaves. Cut pinions are usually difficult to repair if prone to damage or worn . They usually have to be repaced . Another part called lantern pinions are also present. These kind of pinions are often found to be used in American kitchens and lantern clocks. Notice the hardened steel wires taking the place of leaves. Lantern pinions are the most expensive to make and they have less friction than a cut pinion with same number of leaves . An uni lantern pinion is equal to 10 leaf cut pinion . There is a solution just replace the wires. 
+
+
       
 * Net informations - [Sources 1](https://www.instructables.com/id/Making-a-Wall-Hanging-Brass-Mechanical-Alarm-Clock/)
 
