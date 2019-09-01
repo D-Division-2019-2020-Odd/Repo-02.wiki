@@ -264,3 +264,29 @@ Then comes the involute tooth profile. It exhibits the sloping sides and a squar
 
 ![Seat board mounts](https://www.clockworks.com/pics/pics-clock-parts/thumbs/cp28.jpg)
 
+![Chime hammor](https://www.clockworks.com/pics/pics-clock-parts/thumbs/cp1.jpg)
+
+![Hermle moon gear](https://www.clockworks.com/pics/pics-clock-parts/thumbs/cp25.jpg)
+
+![Dial grommets X3](https://www.clockworks.com/pics/pics-clock-parts/thumbs/cp32.jpg)
+
+![Brass tone numerals](https://www.clockworks.com/pics/pics-clock-dials/thumbs/cd2.jpg)
+
+![Case back](https://www.clockworks.com/pics/pics-clock-parts/thumbs/cp13.jpg)
+
+![Spiral finial](https://www.clockworks.com/pics/pics-clock-parts/thumbs/cp11.jpg)
+
+![Eagle finial](https://www.clockworks.com/pics/pics-clock-parts/thumbs/cp12.jpg)
+
+![Count wheel clips X6](https://www.clockworks.com/pics/pics-clock-parts/thumbs/cp31.jpg)
+
+![Convex clock glass](https://www.clockworks.com/pics/pics-clock-parts/thumbs/cp3.jpg)
+
+![Flat clock glass](https://www.clockworks.com/pics/pics-clock-parts/thumbs/cp4.jpg)
+
+![Tall case pulley](https://www.clockworks.com/pics/pics-clock-parts/thumbs/cp41.jpg)
+
+![Chime blocks mounts](https://www.clockworks.com/pics/pics-chime-blocks/thumbs/mountscrews.jpg)
+
+![Small springs](https://www.clockworks.com/pics/pics-clock-parts/thumbs/cp42.jpg)
+
