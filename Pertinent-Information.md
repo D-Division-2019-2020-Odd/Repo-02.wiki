@@ -206,13 +206,6 @@ Then comes the involute tooth profile. It exhibits the sloping sides and a squar
 
 
 
-
-
-
-
-
-
-
 ### PARTS OF A MECHANICAL CLOCK;
 
 
@@ -221,80 +214,115 @@ Then comes the involute tooth profile. It exhibits the sloping sides and a squar
 
 
 ![German hand nuts](https://www.clockworks.com/pics/pics-clock-parts/cp9.jpg)
+### 1. German hand nuts
 
 ![American hand nuts](https://www.clockworks.com/pics/pics-clock-parts/cp14.jpg)
+### 2. American hand nuts
 
 ![Pendulum nuts](https://www.clockworks.com/pics/pics-clock-parts/cp8.jpg)
+### 3. Pendulum nuts
 
 ![Clock nuts](https://www.clockworks.com/pics/pics-clock-parts/thumbs/cp18.jpg)
+### 4. Clock nuts
 
 ![Click spring assortment](https://www.clockworks.com/pics/pics-clock-parts/thumbs/cp36.jpg)
+### 5. Click spring assortment
 
 ![Kieninger click spring](https://www.clockworks.com/pics/pics-clock-parts/thumbs/cp34.jpg)
+### 6. Kieninger click spring
 
 ![Clicks and Rivets](https://www.clockworks.com/pics/pics-clock-parts/thumbs/cp5.jpg)
+### 7. Clicks and Rivets
 
 ![Clicks, wires and rivets](https://www.clockworks.com/pics/pics-clock-parts/thumbs/cp27.jpg)
+### 8. Clicks, wires and rivets
 
 ![Tapered pins](https://www.clockworks.com/pics/pics-clock-parts/thumbs/cp2.jpg)
+### 9. Tapered pins
 
 ![Clock hand washers](https://www.clockworks.com/pics/pics-clock-parts/thumbs/cp7.jpg)
+### 10. Clock hand washers
 
 ![Wooden screw assortment](https://www.clockworks.com/pics/pics-clock-parts/thumbs/cp39.jpg)
-
+### 11.Wooden screw assortment
+ 
 ![Rivets assort](https://www.clockworks.com/pics/pics-clock-parts/thumbs/cp33.jpg)
+### 12. Rivets assort
 
 ![E-Style washers](https://www.clockworks.com/pics/pics-clock-parts/cp17.jpg)
-
-
-
-
-Split washers are similar to C clips as they attach various parts to the movement. These are usually used more on cuckoo clocks. There is 100 mixed sizes in this pack
+### 13. E-Style washers
 
 ![Bracket clock handle](https://www.clockworks.com/pics/pics-clock-parts/thumbs/cp43.jpg)
-
-Bracket Clock Handle
-3 1/2 inch wide, 1 1/2 inch tall, solid brass Bracket Clock top handle. A Bracket clock is a square clock with a square dial, this is the handle that mounts to the top of the clock case.
+### 14. Bracket clock handle
 
 ![Mix bushings](https://www.clockworks.com/pics/pics-clock-parts/thumbs/cp20.jpg)
+### 15. Mix brshing
 
 ![Arbor bushings](https://www.clockworks.com/pics/pics-clock-parts/thumbs/cp26.jpg)
+### 16. Arbor bushings
 
 ![Machine screws](https://www.clockworks.com/pics/pics-clock-parts/thumbs/cp21.jpg)
+### 17. Machine screws
 
-![Clock hair springs](https://www.clockworks.com/pics/pics-clock-parts/thumbs/cp22.jpg)
-
+![c](https://www.clockworks.com/pics/pics-clock-parts/thumbs/cp22.jpg)
+### 18. Machine screws
+ 
 ![Verge assortment](https://www.clockworks.com/pics/pics-clock-parts/thumbs/cp23.jpg)
+### 19. Verge assortment
 
 ![Movement brackets](https://www.clockworks.com/pics/pics-clock-parts/thumbs/cp29.jpg)
+### 20. Movement brackets
 
 ![Chimeboard mounts](https://www.clockworks.com/pics/pics-clock-parts/thumbs/cp30.jpg)
+### 21. Chimeboard mounts
 
 ![Seat board mounts](https://www.clockworks.com/pics/pics-clock-parts/thumbs/cp28.jpg)
+### 22. Seat board mounts
 
 ![Chime hammor](https://www.clockworks.com/pics/pics-clock-parts/thumbs/cp1.jpg)
+### 23. Chime hammor
 
 ![Hermle moon gear](https://www.clockworks.com/pics/pics-clock-parts/thumbs/cp25.jpg)
+### 24. Hermle moon gear
 
 ![Dial grommets X3](https://www.clockworks.com/pics/pics-clock-parts/thumbs/cp32.jpg)
+### 25. Dial grommets X3
 
 ![Brass tone numerals](https://www.clockworks.com/pics/pics-clock-dials/thumbs/cd2.jpg)
+### 26. Brass tone numerals
 
 ![Case back](https://www.clockworks.com/pics/pics-clock-parts/thumbs/cp13.jpg)
+### 27. Case back
 
 ![Spiral finial](https://www.clockworks.com/pics/pics-clock-parts/thumbs/cp11.jpg)
+### 28. Spiral finial
 
 ![Eagle finial](https://www.clockworks.com/pics/pics-clock-parts/thumbs/cp12.jpg)
+### 29. Eagle finial
 
 ![Count wheel clips X6](https://www.clockworks.com/pics/pics-clock-parts/thumbs/cp31.jpg)
+### 30. Count wheel clips X6
 
 ![Convex clock glass](https://www.clockworks.com/pics/pics-clock-parts/thumbs/cp3.jpg)
+### 31. Convex clock glass
 
 ![Flat clock glass](https://www.clockworks.com/pics/pics-clock-parts/thumbs/cp4.jpg)
+### 32. Flat clock glass
 
 ![Tall case pulley](https://www.clockworks.com/pics/pics-clock-parts/thumbs/cp41.jpg)
+### 33. Tall case pulley
 
 ![Chime blocks mounts](https://www.clockworks.com/pics/pics-chime-blocks/thumbs/mountscrews.jpg)
+### 34. Chime blocks mounts
 
 ![Small springs](https://www.clockworks.com/pics/pics-clock-parts/thumbs/cp42.jpg)
+### 35. Small springs
+
+
+
+
+
+
+
+
 
