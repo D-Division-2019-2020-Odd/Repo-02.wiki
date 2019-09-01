@@ -172,144 +172,21 @@ The wheel ratios in the wheel train are selected so that 1 hour in the clock tur
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
                      
 THE GOING TRAIN:-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-                    In a clock , the larger gears are called  wheels . The wheels engage smaller gears called pinons. A group of gears and pinons that interact with each other to accomplish aspecific function is called a "TRAIN". The going train is the time train of our clock. Its called a going train because, this part of a clock must operate or go continusoly if the clock is to keep time.
-Clocks may have more than 1 train .Many clocks have a straight train and some have both the straight train and a chained train as well as a going train. NO matter how many trains aclock may have, they are all dependent on the going train. The movement is a time only movement . So it has only 1 train.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+                    In a clock , the larger gears are called  wheels . The wheels engage smaller gears called pinons. A group of gears and pinons that interact with each other to accomplish a specific function is called a "TRAIN". The going train is the time train of our clock. Its called a going train because, this part of a clock must operate or go continuously if the clock is to keep time.
+Clocks may have more than 1 train .Many clocks have a straight train and some have both the straight train and a chained train as well as a going train. NO matter how many trains a clock may have, they are all dependent on the going train. The movement is a time only movement . So it has only 1 train.
 The complete train has 5 major building blocks                                                                             
 (i) The power source                                                                      
 (ii)The escapement                                                                            
 (iii) The timing source                                                                                                            
 (iv) The wheel source                                                                                               
 (v)The motion works
-   
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-             Initially it is exhibiting the front part of the clock movement. The square winding of the armour is facing forward as is the center  armour with the hands of the clock attached. Associated with the center armour is a special set of wheels and pinions called "THE MOTION WORKS". They give this curving around the center armour to the right make up "THE WHEEL TRAIN". The clock movement is held together by 2 flat pieces of brass called Plates. A clock movement must have atleast 2 plates , a front plate and a back plate .These plates are held together by spokes and pillars . These pillars are remitted to the plates . Often the pillars are driven into 1 plate with threaded nuts or table pins holding the other plate in place . so that atleast 1 plate can be removed to service the movement.
-
-
-
-                    Between the plates are the gears and other parts that make movement . It consists of an Arbor. Arbors support things like pinions and wheels . There is a short section with a smaller diameter which slips into the bushing hole and together they make up a low friction bearing that allows the arbor to rotate freely between the plates . It also has a wheel . It is usually made up of brass .Generally wheels have 20 or more teeth . And there is a cut pinion ususlly made up of steel . These teeth are called leaves in clock's speak. Cut pinions have usually less thn 20 leaves. Cut pinions are usually difficult to repair if prone to damage or worn . They usually have to be repaced . Another part called lantern pinions are also present. These kind of pinions are often found to be used in American kitchens and lantern clocks. Notice the hardened steel wires taking the place of leaves. Lantern pinions are the most expensive to make and they have less friction than a cut pinion with same number of leaves . An uni lantern pinion is equal to 10 leaf cut pinion . There is a solution just replace the wires. 
-
-
-
-
-
-The 2 different metals used in the clock is not an accident . Parts that move against one another have significantly less frictionif they are made up of different metals. 
-
-
-
-
-
-Most often cycloidal gear is used in antique clocks . Cycloidal refers to the shape of the wheel and pinions teeth . It is a cycloidal tooth profile. It is seen that the sides are almost brutical and the tops look like a curve. The shape of our thumb is generally a repreentataion of cycloidal shape. This profile only works well when large gears drive small pinionS to increase the speed, where overall power transfer is very less. 
-Then comes the involute tooth profile. It exhibits the sloping sides and a squared top . These kind of profiles are used in most of the modern machinery. It is also used in clocks where a small pinion drives larger gear. Here rotational speed is reduced bt not increased. 
+                Initially it is exhibiting the front part of the clock movement. The square winding of the armour is facing forward as is the center  armour with the hands of the clock attached. Associated with the center armour is a special set of wheels and pinions called "THE MOTION WORKS". They give this curving around the center armour to the right make up "THE WHEEL TRAIN". The clock movement is held together by 2 flat pieces of brass called Plates. A clock movement must have at least 2 plates , a front plate and a back plate .These plates are held together by spokes and pillars . These pillars are remitted to the plates . Often the pillars are driven into 1 plate with threaded nuts or table pins holding the other plate in place . so that at least 1 plate can be removed to service the movement.
+                    Between the plates are the gears and other parts that make movement . It consists of an Arbor. Arbors support things like pinions and wheels . There is a short section with a smaller diameter which slips into the bushing hole and together they make up a low friction bearing that allows the arbor to rotate freely between the plates . It also has a wheel . It is usually made up of brass .Generally wheels have 20 or more teeth . And there is a cut pinion usually made up of steel . These teeth are called leaves in clock's speak. Cut pinions have usually less then 20 leaves. Cut pinions are usually difficult to repair if prone to damage or worn . They usually have to be replaced . Another part called lantern pinions are also present. These kind of pinions are often found to be used in American kitchens and lantern clocks. Notice the hardened steel wires taking the place of leaves. Lantern pinions are the most expensive to make and they have less friction than a cut pinion with same number of leaves . An uni lantern pinion is equal to 10 leaf cut pinion . There is a solution just replace the wires. 
+The 2 different metals used in the clock is not an accident . Parts that move against one another have significantly less friction if they are made up of different metals. 
+Most often cycloidal gear is used in antique clocks . Cycloidal refers to the shape of the wheel and pinions teeth . It is a cycloidal tooth profile. It is seen that the sides are almost brutical and the tops look like a curve. The shape of our thumb is generally a representataion of cycloidal shape. This profile only works well when large gears drive small pinionS to increase the speed, where overall power transfer is very less. 
+Then comes the involute tooth profile. It exhibits the sloping sides and a squared top . These kind of profiles are used in most of the modern machinery. It is also used in clocks where a small pinion drives larger gear. Here rotational speed is reduced but not increased. 
 
 
       
