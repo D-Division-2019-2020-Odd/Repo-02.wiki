@@ -163,8 +163,42 @@ The wheel ratios in the wheel train are selected so that 1 hour in the clock tur
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
                      
 THE GOING TRAIN:-
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -204,6 +238,27 @@ Clocks may have more than 1 train .Many clocks have a straight train and some ha
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 The complete train has 5 major building blocks                                                                             
 (i) The power source                                                                      
 (ii)The escapement                                                                            
@@ -211,6 +266,18 @@ The complete train has 5 major building blocks
 (iv) The wheel source                                                                                               
 (v)The motion works
    
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
