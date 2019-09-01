@@ -224,4 +224,4 @@ Then comes the involute tooth profile. It exhibits the sloping sides and a squar
 
 
 
-https://www.clockworks.com/pics/pics-clock-parts/cp9.jpg
+[1. German hand nuts](https://www.clockworks.com/pics/pics-clock-parts/cp9.jpg)
