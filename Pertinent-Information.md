@@ -137,6 +137,13 @@ HOW A CLOCK WORKS:-
    The power source makes the spring weight which provides the power to move the gear on its wheels on the train . There is is a lot of power stored here.So it must have some way to control this relay. This control is provided y the escapement . This acts like a switch to slowly meter the release the power 1 to 3 times through the escape wheel . The rate at which this escape wheel turns is controlled by the pendulum, the timing source . The length of the pendulum determines the rate at which it swings to and fro i.e., longer the length of pendulum , slower will be the rate at which it swings whereas shorter the length of pendulum, faster will be the rate at which the pendulum swings.                   
        The pendulum is connected to the escapement through the crunch which allows the escapement and pendulum to work together. The escapement also provides the power to the crunch to keep the pendulum swinging. The escape wheel controls how fast all the wheels in thewheel train turn.
 The wheel ratios in the wheel train are selected so that 1 hour in the clock turns excatly once per hour to display the time in minutes. Thats where we put the big hand on the clock to indicate the minutes. In order to dispaly both minutes and hours , the motion work's divides the hour limitation of minute hand by 12. To move the hour hand around the dial for every 12 rotations of the minute hand.          
+
+
+
+
+
+
+[https://youtu.be/OWtvbCOkIMM](video 3)
       
 * Net informations - [Sources 1](https://www.instructables.com/id/Making-a-Wall-Hanging-Brass-Mechanical-Alarm-Clock/)
 
