@@ -143,7 +143,30 @@ The wheel ratios in the wheel train are selected so that 1 hour in the clock tur
 
 
 
-* You Tube videos - [https://youtu.be/OWtvbCOkIMM](video 03)
+* You Tube videos - [Video 3](https://youtu.be/OWtvbCOkIMM)
+
+
+
+
+
+
+                     
+THE GOING TRAIN:-
+
+
+
+                    In a clock , the larger gears are called  wheels . The wheels engage smaller gears called pinons. A group of gears and pinons that interact with each other to accomplish aspecific function is called a "TRAIN". The going train is the time train of our clock. Its called a going train because, this part of a clock must operate or go continusoly if the clock is to keep time.
+Clocks may have more than 1 train .Many clocks have a straight train and some have both the straight train and a chained train as well as a going train. NO matter how many trains aclock may have, they are all dependent on the going train. The movement is a time only movement . So it has only 1 train.
+
+The complete train has 5 major building blocks                                                                             
+(i) The power source                                                                      
+(ii)The escapement                                                                            
+(iii) The timing source                                                                                                            
+(iv) The wheel source                                                                                               
+(v)The motion works
+
+
+
 
       
 * Net informations - [Sources 1](https://www.instructables.com/id/Making-a-Wall-Hanging-Brass-Mechanical-Alarm-Clock/)
