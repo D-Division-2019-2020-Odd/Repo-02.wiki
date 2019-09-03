@@ -47,8 +47,8 @@ According to the survey of PCC, the priority given to the objectives is ranked i
 1. Analogue,
 2. User-friendly,
 3. Portable,
-4. Covered back.
-
+4. Covered back,
+5. Good looking.
 
 ## Problem definition version 1 ->
 
