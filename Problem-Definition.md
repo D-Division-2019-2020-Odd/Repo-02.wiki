@@ -18,7 +18,7 @@ Answer:A clock which basically runs with the help of mechanical features like ge
 |10.|What is your final budget?|Within 4000||*|
 |11.|Should the digits be roman or numerical?|numerical |*|
 |12.|whether the clock should be hanging or standing?|a table clock (basically standing)|*|
-
+|13.|D
 
 ### Some of the objectives of our prototype are-
 
