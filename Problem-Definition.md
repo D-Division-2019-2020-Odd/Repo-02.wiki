@@ -28,18 +28,18 @@ Answer:A clock which basically runs with the help of mechanical features like ge
 |1.|User friendly|
 |2.|Portable|
 |3.|Good looking|
-|4.|Sixty teethed gear|
-|5.|
+|4.|Covered|
+|5.|Analogue|
 
 ### Comparison chart for the objectives -
 
-|GOALS - |Stable |Semi-Automatic| User friendly| Cost efficient |Portable| Total|
-|--------|-------|--------------|--------------|----------------|--------|------|
-|Stable |***| 1|1|1|1|= 4|
-|Semi-Automatic|0|***|0|0|1|= 1|
-|User friendly|0|1|***|0|1|= 2|
-|Cost efficient|0|1|1|***|1|= 3|
-|Portable|0|0|0|0|***|=0|
+|GOALS - |User friendly |Portable | Good looking | Covered |Analogue|
+|--------|--------------|---------|--------------|---------|--------|
+|User friendly|***|1|1|1|0|
+|Portable|0|***|1|1|0|
+|Good looking|0|0|***|0|0|
+|Covered|0|0|1|***|0|
+|Analogue|1|1|1|1|***|
 
 
 ## Problem definition version 1 ->
@@ -50,11 +50,11 @@ Answer:A clock which basically runs with the help of mechanical features like ge
 |1.|The total expenditure for the machine should not exceed than Rs.4000|
 |2.|The clock must work on electric power supply.|
 |3.|The clock should be small in size.|
-|5.| The dimensions of the clock should be 0.5 feet in length and height and 6 inches in breadth.|
-|4.| |
-|5.|The clock should have a sound system that .|
+|5.| The dimensions of the clock should be 0.5 feet in length, breadth and height.|
+|4.|The clock is to be 
+|5.|The clock should have a sound system .|
 |6.|The clock must work on electric power.|
-|7.|The clock must not have an alternative operative system like keying. |
+|7.|The clock must have an hour hand a, a minute hand and a second hand.|
 |8.|The clock should be made of insulating materials.|
 
 ## Problem definition version 2 ->
