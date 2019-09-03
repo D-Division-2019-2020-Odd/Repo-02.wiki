@@ -13,12 +13,12 @@ Answer:A clock which basically runs with the help of mechanical features like ge
 |5.|where do you want to install the clock?|On my table|||*|
 |6.|Should it have any alarm or sound system?|It should have sound system. But there is no alarm feature|||*|
 |7.|Should it have any other operative system?(like keys)|Need not|*|||
-|8.|How should your clock work?(electricity,battery or cells)?|Obviously on battery. If possible a provision for charging of battery is needed or changing of battery is needed.||*|
+|8.|How should your clock work?(electricity,battery or cells)?|Electricity||*||
 |9.|Should it be water proof?|Need not|*||
 |10.|What is your final budget?|Within 4000||*|
-|11.|Should the digits be roman or numerical?|numerical |*|
-|12.|whether the clock should be hanging or standing?|a table clock (basically standing)|*|
-|13.|D
+|11.|Should the digits be roman or numerical?|Anyway |*|
+|12.|Whether the clock should be hanging or standing?|A table clock (basically standing)|*|
+|13.|Should it have 12 hour or 24 hour display?||*|
 
 ### Some of the objectives of our prototype are-
 
@@ -50,7 +50,8 @@ Answer:A clock which basically runs with the help of mechanical features like ge
 |1.|The total expenditure for the machine should not exceed than Rs.4000|
 |2.|The clock must run on batter or cells but not electric power supply.|
 |3.|The clock should not be large in size.|
-|4.| 
+|4.| The clock should not be water proof.|
+|5.|The clock should not have an alarm system.|
 
 
 ## Problem definition version 2 ->
@@ -65,7 +66,7 @@ Answer:A clock which basically runs with the help of mechanical features like ge
 |2.|The clock should represent minutes.|
 |3.|The clock should represent seconds.|
 |4.|The clock should have sound system.|
-
+|5.|
 
 
 ## Problem definition version 3 (final) ->
