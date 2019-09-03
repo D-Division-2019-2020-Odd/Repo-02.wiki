@@ -48,10 +48,11 @@ Answer:A clock which basically runs with the help of mechanical features like ge
 |Sl no.| Constraints|
 |------|------------|
 |1.|The total expenditure for the machine should not exceed than Rs.4000|
-|2.|The clock must not run on battery or cells but work on electric power supply.|
-|3.|The clock should not be large in size.|
-|4.| The clock should not be water proof.|
-|5.|The clock should not have an alarm system.|
+|2.|The clock must work on electric power supply.|
+|3.|The clock should be small in size.|
+|5.| The dimensions of the clock should be 0.5 feet in length and height and 6 inches in breadth.|
+|4.| |
+|5.|The clock should have a sound system that .|
 |6.|The clock must work on electric power.|
 |7.|The clock must not have an alternative operative system like keying. |
 |8.|The clock should be made of insulating materials.|
