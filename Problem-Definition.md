@@ -6,19 +6,19 @@ Answer:A clock which basically runs with the help of mechanical features like ge
 
 |Sl.No|Questions|Answers|Objective|Constraints|Functions|
 |-----|---------|-------|---------|-----------|---------|
-|1.|What do you want that mechanical clock to do?|I want the clock to show me seconds, minutes and hour information in digital representation.|||*|
-|2.|What size of the clock you want to be done?|I want a table top machine of the size as small as possible.|*|||
-|3.|what material should be used to make mechanical clock?|Most preferably insulators||*|
-|4.|what type of clock do you want?(manual,automatic,semiautomatic)|It will be kind of semi automatic, since setting the time will happen manually|||*|
-|5.|where do you want to install the clock?|On my table|||*|
-|6.|Should it have any alarm or sound system?|It should have sound system. But there is no alarm feature|||*|
-|7.|Should it have any other operative system?(like keys)|Need not|*|||
-|8.|How should your clock work?(electricity,battery or cells)?|Electricity||*||
-|9.|Should it be water proof?|Need not|*||
-|10.|What is your final budget?|Within 4000||*|
-|11.|Should the digits be roman or numerical?|Anyway |*|
-|12.|Whether the clock should be hanging or standing?|A table clock (basically standing)|*|
-|13.|Should it have 12 hour or 24 hour display?||*|
+|1.|What do you want that mechanical clock to do?|I want the clock to show me seconds, minutes and hour information in digital representation.|---|---|yes|
+|2.|What size of the clock you want to be done?|I want a table top machine of the size as small as possible.|yes|---|---|
+|3.|what material should be used to make mechanical clock?|Most preferably insulators|---|yes|---|
+|4.|what type of clock do you want?(manual,automatic,semiautomatic)|It will be kind of semi automatic, since setting the time will happen manually|---|---|yes|
+|5.|where do you want to install the clock?|On a table|---|---|yes|
+|6.|Should it have any alarm or sound system?|It should have sound system. But there is no alarm feature|---|---|yes|
+|7.|Should it have any other operative system?(like keys)|Need not|yes|---|---|
+|8.|How should your clock work?(electricity,battery or cells)?|Electricity|---|yes|---|
+|9.|Should it be water proof?|Need not|yes|---|---|
+|10.|What is your final budget?|Within 4000|---|yes|---|
+|11.|Should the digits be roman or numerical?|Anyway |yes|---|---|
+|12.|Whether the clock should be hanging or standing?|A table clock (basically standing)|yes|---|---|
+|13.|Should it have 12 hour or 24 hour display?|---|yes|---|
 
 ### Some of the objectives of our prototype are-
 
@@ -43,7 +43,12 @@ Answer:A clock which basically runs with the help of mechanical features like ge
 |Total| 1|2|4|3|0|
 
 
-According to the survey of PCC, the priority given to the objectives is ranked in the order of decreasing value of the
+According to the survey of PCC, the priority given to the objectives is ranked in the order of decreasing value of the importance and are listed as follows:-
+1. Analogue,
+2. User-friendly,
+3. Portable,
+4. Covered back.
+
 
 ## Problem definition version 1 ->
 
