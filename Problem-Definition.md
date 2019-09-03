@@ -3,8 +3,12 @@ Answer:A clock which basically runs with the help of mechanical features like ge
 
 ![imagemachine](https://github.com/D-Division-2019-2020-Odd/Repo-02/blob/master/Mechanical%20clock.jpg)
 
+### PHASE 1: PROBLEM DEFINITION
+To get a clarifiction regarding what our client actually wants from our MECHANICAL CLOCK , here we have translaed the client's needs into the form that we require.
 
-|Sl.No|Questions|Answers|Objective|Constraints|Functions|
+ **This table represents stage 1 of five stage prescriptive model the design process** 
+
+|Sl.No|Client's need|Tasks|Objective|Constraints|Functions|
 |-----|---------|-------|---------|-----------|---------|
 |1.|What do you want that mechanical clock to do?|I want the clock to show me seconds, minutes and hour information in digital representation.|---|---|yes|
 |2.|What size of the clock you want to be done?|I want a table top machine of the size as small as possible.|yes|---|---|
