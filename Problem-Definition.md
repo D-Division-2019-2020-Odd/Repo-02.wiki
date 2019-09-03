@@ -40,7 +40,7 @@ Answer:A clock which basically runs with the help of mechanical features like ge
 |Good looking|0|0|***|0|0|0|
 |Covered|0|0|1|***|0|1|
 |Analogue|1|1|1|1|***|4|
-|Total| 1|3|4|3|0|
+|Total| 1|2|4|3|0|
 
 
 ## Problem definition version 1 ->
