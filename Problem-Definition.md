@@ -1,7 +1,8 @@
 ### What do you mean by mechanical clock?
 Answer:A clock which basically runs with the help of mechanical features like gears and many other stuff. And not just on electronic stuff.
 
-![mechanical clock](https://github.com/D-Division-2019-2020-Odd/Repo-02/blob/master/Mechanical%20clock.jpgmecme)
+
+
 
 |Sl.No|Questions|Answers|Objective|Constraints|Functions|
 |-----|---------|-------|---------|-----------|---------|
