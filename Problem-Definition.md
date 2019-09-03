@@ -24,7 +24,7 @@ To get a clarifiction regarding what our client actually wants from our MECHANIC
 |12.|Whether the clock should be hanging or standing?|A table clock (basically standing)|yes|---|---|
 |13.|Should it have 12 hour or 24 hour display?|---|yes|---|
 
-### 1.1 Some of the objectives of our prototype are-
+### 1.1(a) Some of the objectives of our prototype are-
 
 |Sl no.|  Objectives|
 |------|------------|
@@ -35,7 +35,7 @@ To get a clarifiction regarding what our client actually wants from our MECHANIC
 |5.|Analogue|
 
 
-### 1.2 Pair-wise Comparison Chart (PCC) for the objectives -
+### 1.1(b) Pair-wise Comparison Chart (PCC) for the objectives -
 
 PCC :- A technique in which various objectives are prioritized.
   
@@ -55,7 +55,8 @@ According to the survey of PCC, the priority given to the objectives is ranked i
 4. Covered back,
 5. Good looking.
 
-## Problem definition version 1 ->
+### Problem definition version 1.1
+               Design an analogue mechanical clock which is user friendly. The device must be portable that allows one to carry it anywhere with less efforts. The back of this clock should be covered as well as can be serviceable. The mechanical clock so designed should be good in its appearance and marked to be attractive.      
 
 ### And some of the Client's constraints are -
 |Sl no.| Constraints|
