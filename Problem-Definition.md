@@ -61,10 +61,10 @@ Answer:A clock which basically runs with the help of mechanical features like ge
 
 |Sl.no |Functions|
 |------|---------|
-|1.|The machine should run on electricity .|
-|2.|The machine should have conveyer belt to move the bottle .|
-|3.|The machine should tighten the plastic caps to the bottle .|
-|4.|The machine should be able to put the caps automatically to the bottle .|
+|1.|The clock should run on battery or cells .|
+|2.|The clock should be semi automatic.|
+|3.|The clock should be portable.|
+|4.|The clock should have sound system but not alarm .|
 
 
 
