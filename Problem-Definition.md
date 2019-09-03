@@ -33,13 +33,14 @@ Answer:A clock which basically runs with the help of mechanical features like ge
 
 ### Comparison chart for the objectives -
 
-|GOALS - |User friendly |Portable | Good looking | Covered |Analogue|
-|--------|--------------|---------|--------------|---------|--------|
-|User friendly|***|1|1|1|0|
-|Portable|0|***|1|1|0|
-|Good looking|0|0|***|0|0|
-|Covered|0|0|1|***|0|
-|Analogue|1|1|1|1|***|
+|GOALS - |User friendly |Portable | Good looking | Covered |Analogue|Total|
+|--------|--------------|---------|--------------|---------|--------|-----|
+|User friendly|***|1|1|1|0|3|
+|Portable|0|***|1|1|0|2|
+|Good looking|0|0|***|0|0|0|
+|Covered|0|0|1|***|0|1|
+|Analogue|1|1|1|1|***|4|
+|Total| 1|3|4|3|0|
 
 
 ## Problem definition version 1 ->
