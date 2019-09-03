@@ -138,7 +138,7 @@ According to the survey of PCC, the priority given to the objectives is ranked i
 |7.|The clock must have an hour hand a, a minute hand and a second hand.|
 |8.|The clock should be made of insulating materials.|
 
-## Problem definition version 2 ->
+### Problem definition version 1.2
          
 
 
