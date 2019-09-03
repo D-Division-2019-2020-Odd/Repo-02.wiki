@@ -24,8 +24,7 @@ To get a clarifiction regarding what our client actually wants from our MECHANIC
 |12.|Whether the clock should be hanging or standing?|A table clock (basically standing)|yes|---|---|
 |13.|Should it have 12 hour or 24 hour display?|---|yes|---|
 
-### Some of the objectives of our prototype are-
-
+### 1.1 Some of the objectives of our prototype are-
 
 |Sl no.|  Objectives|
 |------|------------|
@@ -35,8 +34,11 @@ To get a clarifiction regarding what our client actually wants from our MECHANIC
 |4.|Covered|
 |5.|Analogue|
 
-### Pair-wise Comparison Chart (PCC) for the objectives -
 
+### 1.2 Pair-wise Comparison Chart (PCC) for the objectives -
+
+PCC :- A technique in which various objectives are prioritized.
+  
 |GOALS - |User friendly |Portable | Good looking | Covered |Analogue|Total|
 |--------|--------------|---------|--------------|---------|--------|-----|
 |User friendly|***|1|1|1|0|3|
@@ -45,7 +47,6 @@ To get a clarifiction regarding what our client actually wants from our MECHANIC
 |Covered|0|0|1|***|0|1|
 |Analogue|1|1|1|1|***|4|
 |Total| 1|2|4|3|0|
-
 
 According to the survey of PCC, the priority given to the objectives is ranked in the order of decreasing value of the importance and are listed as follows:-
 1. Analogue,
