@@ -28,6 +28,15 @@ The first tower clocks were actuated by cogwheels pulled by a weight, whose forc
 
 ## 'HISTORY OF MECHANICAL CLOCKS...' 
 
+
+### SOME ANCIENT WAYS OF TIME MEASUREMENT :-
+
+[Image 1.](http://www.smashinglists.com/wp-content/uploads/2010/08/hourglass-600x573.jpg)
+
+[Image 2.](https://upload.wikimedia.org/wikipedia/commons/2/2f/Kerzenuhr.jpg)
+
+[Image 3.](http://www.historyofwatch.com/images/historyofwatch/sundial-4-small.jpg)
+
 In the early to mid-14th century, large mechanical clocks began to appear in the towers of several Italian cities. There is no record of any working models preceding these public clocks that were weight-driven and regulated by verge-and-foliot escapements. Verge-and-foliot mechanisms reigned for more than 300 years with variations in the shape of the foliot, but all had the same basic problem: The period of oscillation depended heavily on the amount of driving force and the amount of friction in the drive so the rate was difficult to regulate.
 
 
