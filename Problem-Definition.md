@@ -54,6 +54,10 @@ Answer:A clock which basically runs with the help of mechanical features like ge
 
 ## Problem definition version 2 ->
 
+
+
+### Some of the functions of our prototype-
+
 |Sl.no |Functions|
 |------|---------|
 |1.|The machine should run on electricity .|
