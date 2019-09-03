@@ -28,11 +28,8 @@ Answer:A clock which basically runs with the help of mechanical features like ge
 |1.|User friendly|
 |2.|Portable|
 |3.|Good looking|
-|4.|Stable|
-|5.|Semi-Automatic|
-|6.|Cost efficient|
-
-
+|4.|Sixty teethed gear|
+|5.|
 
 ### Comparison chart for the objectives -
 
