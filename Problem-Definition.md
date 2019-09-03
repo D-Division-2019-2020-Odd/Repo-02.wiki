@@ -57,13 +57,7 @@ According to the survey of PCC, the priority given to the objectives is ranked i
 5. Good looking.
 
 ### Problem definition version 1.1
-
-
-
-
-
-
-                "Design an analogue mechanical clock which is user friendly. The device must be portable that allows one to carry it anywhere with less efforts. The back of this clock should be covered as well as can be serviceable. The mechanical clock so designed should be good in its appearance and marked to be attractive."
+            "Design an analogue mechanical clock which is user friendly. The device must be portable that allows one to carry it anywhere with less efforts. The back of this clock should be covered as well as can be serviceable. The mechanical clock so designed should be good in its appearance and marked to be attractive."
      
 
 ## 1.2 CONSTRAINTS
@@ -82,7 +76,7 @@ According to the survey of PCC, the priority given to the objectives is ranked i
 |8.|The clock should be made of insulating materials.|
 
 ## Problem definition version 2 ->
-                        Design an analogue mechanical clock which is user friendly. The device must be portable that allows one to carry it anywhere with less efforts. The back of this clock should be covered as well as can be serviceable. The mechanical clock so designed should be good in its appearance and marked to be attractive.The clock should be affordable which implies its cost to be limited and not greater than Rs.4000/-. The appliance should work due to charge supply . In order to be portable, the dimensions of the device should be 0.5 in its length, breadth and height.The clock is asked to be perfect on a study table thus, it is to be small in its size.The clock should contain 3 hands as short medium and longer to represent hour, minute and seconds respectively. As it is told to be working due to electricity it is mandatory that the clock must be affixed with insulating materials or medium. 
+          Design an analogue mechanical clock which is user friendly. The device must be portable that allows one to carry it anywhere with less efforts. The back of this clock should be covered as well as can be serviceable. The mechanical clock so designed should be good in its appearance and marked to be attractive.The clock should be affordable which implies its cost to be limited and not greater than Rs.4000/-. The appliance should work due to charge supply . In order to be portable, the dimensions of the device should be 0.5 in its length, breadth and height.The clock is asked to be perfect on a study table thus, it is to be small in its size.The clock should contain 3 hands as short medium and longer to represent hour, minute and seconds respectively. As it is told to be working due to electricity it is mandatory that the clock must be affixed with insulating materials or medium. 
 
 
 ### Some of the functions of our prototype-
