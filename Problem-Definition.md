@@ -52,6 +52,8 @@ Answer:A clock which basically runs with the help of mechanical features like ge
 |3.|The clock should not be large in size.|
 |4.| The clock should not be water proof.|
 |5.|The clock should not have an alarm system.|
+|6.|The clock must work on electric power.|
+|7.|The clock must not have an alternative operative system like keying. |
 
 
 ## Problem definition version 2 ->
