@@ -15,3 +15,52 @@ Answer:A clock which basically runs with the help of mechanical features like ge
 |8.|How should your clock work?(electricity,battery or cells)?|Obviously on battery. If possible a provision for charging of battery is needed or changing of battery is needed.||*|
 |9.|Should it be water proof?|Need not|*||
 |10.|What is your final budget?|Within 4000||*|
+
+
+
+### Some of the objectives of our prototype are-
+
+
+|Sl no.|  Objectives|
+|------|------------|
+|1.|User friendly|
+|2.|Portable|
+|3.|Good looking|
+|4.|Stable|
+|5.|Semi-Automatic|
+|6.|Cost efficient|
+
+
+
+### Comparison chart for the objectives -
+
+|GOALS - |Stable |Semi-Automatic| User friendly| Cost efficient |Portable| Total|
+|--------|-------|--------------|--------------|----------------|--------|------|
+|Stable |***| 1|1|1|1|= 4|
+|Semi-Automatic|0|***|0|0|1|= 1|
+|User friendly|0|1|***|0|1|= 2|
+|Cost efficient|0|1|1|***|1|= 3|
+|Portable|0|0|0|0|***|=0|
+
+
+## Problem definition version 1 ->
+
+### And some of the Client's constraints are -
+|Sl no.| Constraints|
+|------|------------|
+|1.|The total expenditure for the machine should not exceed than Rs.4000|
+|2.|The machine should be semi- automatic .|
+
+
+## Problem definition version 2 ->
+
+|Sl.no |Functions|
+|------|---------|
+|1.|The machine should run on electricity .|
+|2.|The machine should have conveyer belt to move the bottle .|
+|3.|The machine should tighten the plastic caps to the bottle .|
+|4.|The machine should be able to put the caps automatically to the bottle .|
+
+
+
+## Problem definition version 3 (final) ->
