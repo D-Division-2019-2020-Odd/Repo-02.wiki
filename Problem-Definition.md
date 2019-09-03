@@ -51,6 +51,8 @@ Answer:A clock which basically runs with the help of mechanical features like ge
 |------|------------|
 |1.|The total expenditure for the machine should not exceed than Rs.4000|
 |2.|The clock must run on batter or cells but not electric power supply.|
+|3.|The clock should not be large in size.|
+|4.| 
 
 
 ## Problem definition version 2 ->
