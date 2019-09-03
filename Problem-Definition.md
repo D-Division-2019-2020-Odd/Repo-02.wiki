@@ -50,7 +50,7 @@ Answer:A clock which basically runs with the help of mechanical features like ge
 |Sl no.| Constraints|
 |------|------------|
 |1.|The total expenditure for the machine should not exceed than Rs.4000|
-|2.|The machine should be semi- automatic .|
+|2.|The clock must run on batter or cells but not electric power supply.|
 
 
 ## Problem definition version 2 ->
@@ -61,10 +61,10 @@ Answer:A clock which basically runs with the help of mechanical features like ge
 
 |Sl.no |Functions|
 |------|---------|
-|1.|The clock should run on battery or cells .|
-|2.|The clock should be semi automatic.|
-|3.|The clock should be portable.|
-|4.|The clock should have sound system but not alarm .|
+|1.|The clock should represent hours.|
+|2.|The clock should represent minutes.|
+|3.|The clock should represent seconds.|
+|4.|The clock should have sound system.|
 
 
 
