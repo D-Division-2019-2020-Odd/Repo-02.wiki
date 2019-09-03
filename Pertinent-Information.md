@@ -37,6 +37,8 @@ The first tower clocks were actuated by cogwheels pulled by a weight, whose forc
 
 [Image 3.](http://www.historyofwatch.com/images/historyofwatch/sundial-4-small.jpg)
 
+[Image 4.](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYhquYB1o59J-lDarpdhpimYMvZiRJFdimbTYTfKJ6hLi1zJdTcg)
+
 In the early to mid-14th century, large mechanical clocks began to appear in the towers of several Italian cities. There is no record of any working models preceding these public clocks that were weight-driven and regulated by verge-and-foliot escapements. Verge-and-foliot mechanisms reigned for more than 300 years with variations in the shape of the foliot, but all had the same basic problem: The period of oscillation depended heavily on the amount of driving force and the amount of friction in the drive so the rate was difficult to regulate.
 
 
@@ -125,9 +127,9 @@ This video exhibits the construction of a simple and an easy Mechanical Clock. T
 
 
 
-This video takes us through the journey of fascinating world of clocks and ideology . It explains us the basic functions of simple time only mehanical clock, its movements and ultimately how a clock tells time .
-It also exihibits the movements of parts of clcock reassemble and then put it in peak so that it will run reliably . This will give us a solid foundation for future training , inspection, commom magnet tutorials, procedures ans lubrication in detail.                                   
-           For this tutorial, it is tied up with the time only movement available from time savers {(part no.: 30468 in the times savers catelogue) or on its website}The tools we need are (i)(ii)(iii)(iv)(v)
+This video takes us through the journey of fascinating world of clocks and ideology . It explains us the basic functions of simple time only mechanical clock, its movements and ultimately how a clock tells time .
+It also exhibits the movements of parts of clock reassemble and then put it in peak so that it will run reliably . This will give us a solid foundation for future training , inspection, common magnet tutorials, procedures ans lubrication in detail.                                   
+           For this tutorial, it is tied up with the time only movement available from time savers {(part no.: 30468 in the times savers catalogue ) or on its website}
 
 
 
@@ -157,8 +159,8 @@ HOW A CLOCK WORKS:-
 
 
  The power source makes the spring weight which provides the power to move the gear on its wheels on the train . There is is a lot of power stored here.So it must have some way to control this relay. This control is provided y the escapement . This acts like a switch to slowly meter the release the power 1 to 3 times through the escape wheel . The rate at which this escape wheel turns is controlled by the pendulum, the timing source . The length of the pendulum determines the rate at which it swings to and fro i.e., longer the length of pendulum , slower will be the rate at which it swings whereas shorter the length of pendulum, faster will be the rate at which the pendulum swings.                   
-       The pendulum is connected to the escapement through the crunch which allows the escapement and pendulum to work together. The escapement also provides the power to the crunch to keep the pendulum swinging. The escape wheel controls how fast all the wheels in thewheel train turn.
-The wheel ratios in the wheel train are selected so that 1 hour in the clock turns excatly once per hour to display the time in minutes. Thats where we put the big hand on the clock to indicate the minutes. In order to dispaly both minutes and hours , the motion work's divides the hour limitation of minute hand by 12. To move the hour hand around the dial for every 12 rotations of the minute hand.          
+       The pendulum is connected to the escapement through the crunch which allows the escapement and pendulum to work together. The escapement also provides the power to the crunch to keep the pendulum swinging. The escape wheel controls how fast all the wheels in the wheel train turn.
+The wheel ratios in the wheel train are selected so that 1 hour in the clock turns exactly once per hour to display the time in minutes. That's where we put the big hand on the clock to indicate the minutes. In order to display both minutes and hours , the motion work's divides the hour limitation of minute hand by 12. To move the hour hand around the dial for every 12 rotations of the minute hand.          
 
 
 
@@ -194,12 +196,12 @@ The complete train has 5 major building blocks
                 Initially it is exhibiting the front part of the clock movement. The square winding of the armour is facing forward as is the center  armour with the hands of the clock attached. Associated with the center armour is a special set of wheels and pinions called "THE MOTION WORKS". They give this curving around the center armour to the right make up "THE WHEEL TRAIN". The clock movement is held together by 2 flat pieces of brass called Plates. A clock movement must have at least 2 plates , a front plate and a back plate .These plates are held together by spokes and pillars . These pillars are remitted to the plates . Often the pillars are driven into 1 plate with threaded nuts or table pins holding the other plate in place . so that at least 1 plate can be removed to service the movement.
                     Between the plates are the gears and other parts that make movement . It consists of an Arbor. Arbors support things like pinions and wheels . There is a short section with a smaller diameter which slips into the bushing hole and together they make up a low friction bearing that allows the arbor to rotate freely between the plates . It also has a wheel . It is usually made up of brass .Generally wheels have 20 or more teeth . And there is a cut pinion usually made up of steel . These teeth are called leaves in clock's speak. Cut pinions have usually less then 20 leaves. Cut pinions are usually difficult to repair if prone to damage or worn . They usually have to be replaced . Another part called lantern pinions are also present. These kind of pinions are often found to be used in American kitchens and lantern clocks. Notice the hardened steel wires taking the place of leaves. Lantern pinions are the most expensive to make and they have less friction than a cut pinion with same number of leaves . An uni lantern pinion is equal to 10 leaf cut pinion . There is a solution just replace the wires. 
 The 2 different metals used in the clock is not an accident . Parts that move against one another have significantly less friction if they are made up of different metals. 
-Most often cycloidal gear is used in antique clocks . Cycloidal refers to the shape of the wheel and pinions teeth . It is a cycloidal tooth profile. It is seen that the sides are almost brutical and the tops look like a curve. The shape of our thumb is generally a representataion of cycloidal shape. This profile only works well when large gears drive small pinionS to increase the speed, where overall power transfer is very less. 
+Most often cycloidal gear is used in antique clocks . Cycloidal refers to the shape of the wheel and pinions teeth . It is a cycloidal tooth profile. It is seen that the sides are almost brutical and the tops look like a curve. The shape of our thumb is generally a representation of cycloidal shape. This profile only works well when large gears drive small pinions to increase the speed, where overall power transfer is very less. 
 Then comes the involute tooth profile. It exhibits the sloping sides and a squared top . These kind of profiles are used in most of the modern machinery. It is also used in clocks where a small pinion drives larger gear. Here rotational speed is reduced but not increased. 
 
 
       
-* Net informations - [Sources 1](https://www.instructables.com/id/Making-a-Wall-Hanging-Brass-Mechanical-Alarm-Clock/)
+* Net information - [Sources 1](https://www.instructables.com/id/Making-a-Wall-Hanging-Brass-Mechanical-Alarm-Clock/)
 
 * Official site -  info@woodentimes.com                                                                               
                        David Atkinson                                                                                             
