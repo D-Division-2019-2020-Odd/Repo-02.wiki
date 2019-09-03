@@ -31,7 +31,7 @@ Answer:A clock which basically runs with the help of mechanical features like ge
 |4.|Covered|
 |5.|Analogue|
 
-### Comparison chart for the objectives -
+### Pair-wise Comparison Chart (PCC) for the objectives -
 
 |GOALS - |User friendly |Portable | Good looking | Covered |Analogue|Total|
 |--------|--------------|---------|--------------|---------|--------|-----|
@@ -42,6 +42,8 @@ Answer:A clock which basically runs with the help of mechanical features like ge
 |Analogue|1|1|1|1|***|4|
 |Total| 1|2|4|3|0|
 
+
+According to the survey of PCC, the priority given to the objectives is ranked in the order of decreasing value of the
 
 ## Problem definition version 1 ->
 
