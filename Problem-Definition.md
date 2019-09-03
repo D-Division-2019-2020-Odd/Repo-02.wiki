@@ -59,7 +59,7 @@ According to the survey of PCC, the priority given to the objectives is ranked i
 |2.|The clock must work on electric power supply.|
 |3.|The clock should be small in size.|
 |5.| The dimensions of the clock should be 0.5 feet in length, breadth and height.|
-|4.|The clock is to be 
+|4.|The clock has to be preferable o a table.|
 |5.|The clock should have a sound system .|
 |6.|The clock must work on electric power.|
 |7.|The clock must have an hour hand a, a minute hand and a second hand.|
@@ -76,8 +76,8 @@ According to the survey of PCC, the priority given to the objectives is ranked i
 |1.|The clock should represent hours.|
 |2.|The clock should represent minutes.|
 |3.|The clock should represent seconds.|
-|4.|The clock should have sound system.|
-|5.|
+|4.|The clock should have sound system that produces a ticking sound for seconds.|
+|5.|The clock has to be semi-automatics.|
 
 
 ## Problem definition version 3 (final) ->
