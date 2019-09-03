@@ -68,6 +68,22 @@ According to the survey of PCC, the priority given to the objectives is ranked i
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
             "Design an analogue mechanical clock which is user friendly. The device must be portable that allows one to carry it anywhere with less efforts. The back of this clock should be covered as well as can be serviceable. The mechanical clock so designed should be good in its appearance and marked to be attractive."
 
 
@@ -78,7 +94,27 @@ According to the survey of PCC, the priority given to the objectives is ranked i
 
 
 
-     
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 1.2 CONSTRAINTS
 
