@@ -45,7 +45,7 @@ PCC :- A technique in which various objectives are prioritized.
 |Portable|0|***|1|0|1|
 |Good looking|0|0|***|0|0|
 |Analogue|1|1|1|***|3|
-|Total| 1|1|3|2|
+|Total| 1|2|3|0|
 
 According to the survey of PCC, the priority given to the objectives is ranked in the order of decreasing value of the importance and are listed as follows:-
 1. Analogue,
