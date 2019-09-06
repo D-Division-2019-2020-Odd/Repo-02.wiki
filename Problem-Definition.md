@@ -39,21 +39,19 @@ To get a clarifiction regarding what our client actually wants from our MECHANIC
 
 PCC :- A technique in which various objectives are prioritized.
   
-|GOALS - |User friendly |Portable | Good looking | Covered |Analogue|Total|
-|--------|--------------|---------|--------------|---------|--------|-----|
-|User friendly|***|1|1|1|0|3|
-|Portable|0|***|1|1|0|2|
-|Good looking|0|0|***|0|0|0|
-|Covered|0|0|1|***|0|1|
-|Analogue|1|1|1|1|***|4|
+|GOALS - |User friendly |Portable | Good looking |Analogue|Total|
+|--------|--------------|---------|--------------|--------|-----|
+|User friendly|***|1|1|0|3|
+|Portable|0|***|1|0|2|
+|Good looking|0|0|***|0|0|
+|Analogue|1|1|1|***|4|
 |Total| 1|2|4|3|0|
 
 According to the survey of PCC, the priority given to the objectives is ranked in the order of decreasing value of the importance and are listed as follows:-
 1. Analogue,
 2. User-friendly,
 3. Portable,
-4. Covered back,
-5. Good looking.
+4. Good looking.
 
 ### Problem definition version 1.1
 
@@ -130,7 +128,7 @@ According to the survey of PCC, the priority given to the objectives is ranked i
 |1.|The total expenditure for the machine should not exceed than Rs.4000|
 |2.|The clock must work on electric power supply.|
 |3.|The clock should be small in size.|
-|5.| The dimensions of the clock should be 0.5 feet in length, breadth and height.|
+|5.| The dimensions of the clock should be 5,6,7 feet in length, breadth and height respectively.|
 |4.|The clock has to be preferable on a table.|
 |5.|The clock should have a sound system .|
 |6.|The clock must work on electric power.|
