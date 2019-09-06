@@ -32,8 +32,7 @@ To get a clarifiction regarding what our client actually wants from our MECHANIC
 |1.|User friendly|
 |2.|Portable|
 |3.|Good looking|
-|4.|Covered|
-|5.|Analogue|
+|4.|Analogue|
 
 
   ### 1.1(b) Pair-wise Comparison Chart (PCC) for the objectives -
