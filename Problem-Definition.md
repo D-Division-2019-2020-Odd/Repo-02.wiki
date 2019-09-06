@@ -127,13 +127,11 @@ According to the survey of PCC, the priority given to the objectives is ranked i
 |------|------------|
 |1.|The total expenditure for the machine should not exceed than Rs.4000|
 |2.|The clock must work on electric power supply.|
-|3.|The clock should be small in size.|
-|5.| The dimensions of the clock should be 2,3,3.5 feet in length, breadth and height respectively.|
+|3.||
+|5.|The dimensions of the clock should be 1 , 1 and 1/2 feet in length, breadth and height respectively.|
 |4.|The clock has to be preferable on a table.|
-|5.|The clock should have a sound system .|
-|6.|The clock must work on electric power.|
-|7.|The clock must have an hour hand a, a minute hand and a second hand.|
-|8.|The clock should be made of insulating materials.|
+|5.||
+|6.|The clock should be made of insulating materials.|
 
 ### Problem definition version 1.2
          
@@ -199,7 +197,7 @@ According to the survey of PCC, the priority given to the objectives is ranked i
 |2.|The clock should represent minutes.|
 |3.|The clock should represent seconds.|
 |4.|The clock should have sound system that produces a ticking sound for seconds.|
-|5.|The clock has to be semi-automatics.|
+
 
 
 ### Problem definition version 1.3
