@@ -127,15 +127,16 @@ According to the survey of PCC, the priority given to the objectives is ranked i
 |------|------------|
 |1.|The total expenditure for the machine should not exceed than Rs.4000|
 |2.|The clock must work on electric power supply.|
-|3.||
-|5.|The dimensions of the clock should be 1 , 1 and 1/2 feet in length, breadth and height respectively.|
-|4.|The clock has to be preferable on a table.|
-|5.||
-|6.|The clock should be made of insulating materials.|
+|3.|If the friction in the bearing surfaces or between the gears is too great , the clock will be at stand still. So the clock weights need to lift the clock's hand|
+|4.|The dimensions of the clock should be 1 , 1 and 1/2 feet in length, breadth and height respectively.|
+|5.|The clock has to be preferable on a table.|
+|6.|The clock should have a better clearance so as to reduce the friction.|
+|7.|The clock should be made of insulating materials.|
+|8.|Painting doesn't adhere well to acrylic. At times applying paint or stain t gear teeth can increase the friction. So giving a minimalistic aesthetic look should be finished properly.|
+|9.|Mechanical clocks are not too durable using a typical gear ratio, thus motorized automatic winding mechanism should be adopted.
 
 ### Problem definition version 1.2
          
-
 
 
 
